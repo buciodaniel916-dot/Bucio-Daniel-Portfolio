@@ -1,6 +1,6 @@
 # Personal Portfolio Website
 
-**Author:** Your Full Name (Lastname, Firstname, Section)
+**Author:** Daniel Mocorro Bucio
 **Course:** IT 110 Final Project, JSON-Driven Personal Portfolio Website
 
 ## Description
