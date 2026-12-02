@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <meta name="description" content="Personal portfolio website built with HTML, CSS, JavaScript, and a JSON data file.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%2314213d'/%3E%3Cpath d='M30 28h24a16 16 0 0 1 0 32H42v14H30z' fill='%23ffd23f'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <a class="brand" id="brandName" href="#home">Portfolio</a>
+
+    <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="siteNav">Menu</button>
+
+    <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <button type="button" class="theme-toggle" id="themeToggle" aria-pressed="false">Dark mode</button>
+  </header>
+
+  <!-- Loading and error feedback for the JSON request -->
+  <div class="status" id="status" role="status" aria-live="polite">
+    <span class="spinner" aria-hidden="true"></span>
+    <span id="statusText">Loading portfolio…</span>
+  </div>
+
+  <section class="error-panel" id="errorPanel" role="alert" hidden>
+    <h2>The portfolio data could not be loaded</h2>
+    <p id="errorMessage"></p>
+    <button type="button" class="button" id="retryButton">Try again</button>
+  </section>
+
+  <noscript>
+    <p class="noscript">This portfolio builds itself with JavaScript. Please turn JavaScript on to view it.</p>
+  </noscript>
+
+  <main id="main" hidden>
+
+    <section class="hero" id="home" aria-labelledby="heroName">
+      <div class="hero-text">
+        <p class="hero-role" id="heroRole"></p>
+        <h1 id="heroName"></h1>
+        <p class="hero-tagline" id="heroTagline"></p>
+        <a class="button" id="heroCta" href="#projects"></a>
+      </div>
+      <figure class="hero-photo">
+        <img id="heroImage" width="400" height="400" alt="">
+      </figure>
+    </section>
+
+    <section id="about" aria-labelledby="aboutTitle">
+      <h2 id="aboutTitle">About me</h2>
+      <div class="about-grid">
+        <div class="about-text" id="aboutText"></div>
+        <aside class="about-side" aria-label="Interests and goals">
+          <h3>Interests</h3>
+          <ul class="plain-list" id="interestsList"></ul>
+          <h3>Goals</h3>
+          <ul class="plain-list" id="goalsList"></ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="skills" aria-labelledby="skillsTitle">
+      <h2 id="skillsTitle">Skills</h2>
+      <div class="skills-grid" id="skillsGrid"></div>
+    </section>
+
+    <section id="projects" aria-labelledby="projectsTitle">
+      <h2 id="projectsTitle">Projects</h2>
+      <div class="filter-bar" id="projectFilters" role="group" aria-label="Filter projects by technology"></div>
+      <p class="project-count" id="projectCount" aria-live="polite"></p>
+      <div class="project-grid" id="projectGrid"></div>
+    </section>
+
+    <section id="education" aria-labelledby="educationTitle">
+      <h2 id="educationTitle">Education</h2>
+      <ol class="timeline" id="educationList"></ol>
+    </section>
+
+    <section id="contact" aria-labelledby="contactTitle">
+      <h2 id="contactTitle">Contact</h2>
+      <p class="contact-intro" id="contactIntro"></p>
+      <p><a class="button" id="emailLink" href="#contact"></a></p>
+      <ul class="social-list" id="socialList"></ul>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" id="siteFooter" hidden>
+    <p id="footerCopyright"></p>
+    <p id="footerNote"></p>
+  </footer>
+
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top" hidden>Top</button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

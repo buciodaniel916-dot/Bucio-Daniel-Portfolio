@@ -1,0 +1,126 @@
+{
+  "personalInfo": {
+    "fullName": "Daniel M Bucio",
+    "role": "Information Technology Student",
+    "tagline": "I build small, working web projects and learn by shipping each one.",
+    "email": "buciodaniel916@gmail.com",
+    "profileImage": "images/danielPicture.png",
+    "profileImageAlt": "Portrait of Daniel M Bucio",
+    "cta": {
+      "label": "See my projects",
+      "href": "#projects"
+    }
+  },
+  "about": {
+    "paragraphs": [
+      "I am an Information Technology student at Caraga State University, College of Computing and Information Sciences. This year I have been learning how the web works from the ground up: structuring pages with HTML, styling them with CSS, and making them respond to people with JavaScript.",
+      "My coursework has been hands-on. I recreated part of a government website homepage from a reference image, built a calculator that works from both buttons and keyboard, practiced array methods on a grade management program, and made a student records viewer that searches, sorts, and filters data loaded from a JSON file.",
+      "This portfolio is a class project in itself. Every piece of content on this page comes from one JSON file, and the page builds itself from that data when it loads."
+    ],
+    "interests": [
+      "Front-end web development",
+      "Building small tools and interfaces",
+      "Working with data in JSON",
+      "Learning new concepts by practicing them"
+    ],
+    "goals": [
+      "Build and deploy complete web applications",
+      "Learn back-end development and databases to become a full-stack developer",
+      "Work on team projects and contribute to open source"
+    ]
+  },
+  "socialLinks": [
+    {
+      "name": "GitHub",
+      "url": "https://github.com/danielbucio-hub/VetManagementSystem",
+      "label": "github.com/your-username"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/in/hinatsuru-uzui-4061b22b9/",
+      "label": "linkedin.com/in/your-username"
+    },
+    {
+      "name": "Facebook",
+      "url": "https://www.facebook.com/daniel.bucio.146",
+      "label": "facebook.com/your.username"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Front-end development",
+      "items": [
+        "Semantic HTML5",
+        "CSS3 with Flexbox and Grid",
+        "Responsive design",
+        "JavaScript (ES6)"
+      ]
+    },
+    {
+      "category": "JavaScript in practice",
+      "items": [
+        "DOM manipulation",
+        "Fetch API and JSON",
+        "Array methods: map, filter, sort, reduce",
+        "Event handling"
+      ]
+    },
+    {
+      "category": "Tools and workflow",
+      "items": [
+        "Git and GitHub",
+        "GitHub Pages",
+        "VS Code and Live Server",
+        "Browser developer tools"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Caraga State University",
+      "program": "Bachelor of Science in Information Technology",
+      "period": "Currently enrolled (2026)",
+      "description": "College of Computing and Information Sciences. Coursework includes web development, programming, and information technology fundamentals."
+    }
+  ],
+  "projects": [
+    {
+      "title": "NRCP Homepage Recreation",
+      "description": "A class laboratory exercise. I recreated part of the National Research Council of the Philippines homepage from a reference screenshot, using semantic HTML, an external stylesheet, Flexbox, positioned banner controls, and a responsive media query.",
+      "image": "images/project1.jpg",
+      "imageAlt": "Screenshot of the recreated NRCP homepage showing the top navigation bar, the agency header, and the events banner.",
+      "technologies": ["HTML5", "CSS3", "Flexbox", "Responsive Design"],
+      "link": "demos/nrcp-homepage/index.html"
+    },
+    {
+      "title": "Calculator",
+      "description": "A calculator interface arranged with CSS Grid and made functional with JavaScript. It handles addition, subtraction, multiplication, division, decimals, clearing, division by zero, and keyboard input.",
+      "image": "images/project2.jpg",
+      "imageAlt": "Screenshot of a dark calculator with an orange operator column, showing the result 25 on its display.",
+      "technologies": ["HTML5", "CSS3", "CSS Grid", "JavaScript"],
+      "link": "demos/calculator/index.html"
+    },
+    {
+      "title": "Student Grade Manager",
+      "description": "A class laboratory exercise on array manipulation. The program adds, removes, and inserts grades, sorts and filters them, calculates statistics, and converts each grade to a remark.",
+      "image": "images/project3.jpg",
+      "imageAlt": "Screenshot of the Student Grade Management System page with output boxes for five array tasks.",
+      "technologies": ["JavaScript", "Array Methods", "DOM"],
+      "link": "demos/grade-manager/index.html"
+    },
+    {
+      "title": "Student Records Viewer",
+      "description": "Loads 25 student records from a JSON file with fetch(), then lets users search, sort, filter by program and year level, and page through the results without changing the original data.",
+      "image": "images/project4.jpg",
+      "imageAlt": "Screenshot of the Student Records Viewer with search, sort, and filter controls above a table of students.",
+      "technologies": ["HTML5", "CSS3", "JavaScript", "Fetch API", "JSON"],
+      "link": "demos/student-records/index.html"
+    }
+  ],
+  "contact": {
+    "intro": "Have a question or want to work together? Send me an email or find me on these platforms."
+  },
+  "footer": {
+    "note": "Built with HTML, CSS, JavaScript, and one JSON file."
+  }
+}
